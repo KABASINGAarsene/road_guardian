@@ -134,11 +134,11 @@ main{max-width:1280px;margin:0 auto;padding:16px 24px 40px}
 /* manager */
 .mgrcard{padding:16px;flex:1;min-height:0;display:flex;flex-direction:column;min-width:0}
 .mgrtop{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-.ringwrap{position:relative;width:128px;height:128px;flex:none}
-.ringwrap svg{width:128px;height:128px;transform:rotate(-90deg)}
+.ringwrap{position:relative;width:172px;height:172px;flex:none}
+.ringwrap svg{width:172px;height:172px;transform:rotate(-90deg)}
 .ringtxt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .ringtxt b{font-size:34px;line-height:1;letter-spacing:-.02em;color:var(--ink)}.ringtxt b.warn{color:var(--amber-t)}.ringtxt b.bad{color:var(--red-t)}
-.ringtxt small{color:var(--soft);font-size:11px;margin-top:4px}
+.ringtxt small{color:var(--mute);font-size:11px;font-weight:700;letter-spacing:.04em;line-height:1.2;text-align:center;margin-top:5px;white-space:nowrap}
 #delta{position:absolute;top:-4px;right:-6px;background:var(--red);color:#fff;font-weight:800;font-size:13px;padding:2px 9px;border-radius:999px;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s}
 #delta.show{opacity:1;transform:none}
 .mgrinfo{flex:1;min-width:220px;display:flex;flex-direction:column;gap:8px}
@@ -230,7 +230,7 @@ details{margin-top:22px;color:var(--mute)}summary{cursor:pointer;font-size:13.5p
     <div class="mgrtop">
      <div class="ringwrap">
       <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" style="stroke:var(--track)" stroke-width="11"/><circle id="ring" cx="60" cy="60" r="52" fill="none" style="stroke:var(--ring-g);transition:stroke-dashoffset .6s,stroke .6s" stroke-width="11" stroke-linecap="round" stroke-dasharray="326.73" stroke-dashoffset="0"/></svg>
-      <div class="ringtxt"><b id="score">100</b><small>SAFETY SCORE / 100</small></div>
+      <div class="ringtxt"><b id="score">100</b><small><small>SAFETY SCORE<br>out of 100</small></div>
       <span id="delta"></span>
      </div>
      <div class="mgrinfo">
