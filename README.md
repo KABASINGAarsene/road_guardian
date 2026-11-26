@@ -91,6 +91,3 @@ Demo signs: **STOP**, **Turn Left**, **Road Hump Ahead**.
 - Built for cars, buses and trucks. Adapting it to motorcycles is future work.
 - Real-world crash reduction is a goal, not a measured result.
 
-## 8. Team
-
-Capstone project. Add team names, supervisor and date here.
